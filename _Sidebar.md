@@ -4,6 +4,7 @@
 
 ## English
 
+- [Runtime compatibility](Compatibility)
 - [Client configuration](Configuration)
 - [API reference](API-Reference)
 - [Batch operations](Batch-Operations)
@@ -15,6 +16,7 @@
 
 ## 简体中文
 
+- [运行环境兼容性](Compatibility-zh-CN)
 - [客户端配置](Configuration-zh-CN)
 - [API 参考](API-Reference-zh-CN)
 - [批量操作](Batch-Operations-zh-CN)
